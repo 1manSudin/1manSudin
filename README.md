@@ -1,4 +1,4 @@
-# Hi there, I'm Siti Nurul Iman 👋
+# Hi there, I'm Siti Nurul Iman binti Sudin 👋
 
 Diploma in Information Technology (Digital Technology) student taking **DFP40443 — Full Stack Web Development** (Session 2 2026/2027) at **Politeknik Kuala Terengganu**, taught by **[En. Fareez](https://github.com/fare4z)**.
 
